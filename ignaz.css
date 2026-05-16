@@ -1,0 +1,74 @@
+ignaz.css
+
+/* ============================================
+   Ignaz Design System — Tokens v0.1
+   Mai 2026
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400;1,9..40,500&display=swap');
+
+:root {
+
+  /* ---- Schriften ---- */
+  --font-serif:      'Spectral', Georgia, serif;
+  --font-sans:       'DM Sans', system-ui, sans-serif;
+
+
+  /* ---- Basis ---- */
+  --color-bg:          #F5F0E8;
+  --color-bg-subtle:   #E8E0D0;
+  --color-text:        #2C2820;
+  --color-text-muted:  #5C5248;
+
+
+  /* ---- Moos (Calm) ---- */
+  --color-moos:        #4A6741;
+  --color-moos-light:  #7A9E6E;
+  --color-moos-subtle: #E8F0E4;
+
+
+  /* ---- Chromgelb (Loud) ---- */
+  --color-yellow:        #FFD600;
+  --color-yellow-subtle: #FFF3B0;
+
+}
+
+
+/* ============================================
+   Theme: Moos dunkel
+   Verwendung: <div data-theme="moos-dark">
+   ============================================ */
+[data-theme="moos-dark"] {
+  --color-bg:          #2D4228;
+  --color-bg-subtle:   #3A5434;
+  --color-text:        #F5F0E8;
+  --color-text-muted:  #A8C4A0;
+  --color-moos:        #7A9E6E;
+  --color-moos-light:  #A8C4A0;
+  --color-moos-subtle: #3A5434;
+}
+
+
+/* ============================================
+   Theme: Chromgelb hell (loud surface)
+   Verwendung: <div data-theme="yellow-light">
+   ============================================ */
+[data-theme="yellow-light"] {
+  --color-bg:         #FFD600;
+  --color-bg-subtle:  #FFF3B0;
+  --color-text:       #2C2820;
+  --color-text-muted: #3D3020;
+}
+
+
+/* ============================================
+   Theme: Chromgelb dunkel
+   Verwendung: <div data-theme="yellow-dark">
+   ============================================ */
+[data-theme="yellow-dark"] {
+  --color-bg:         #2C2820;
+  --color-bg-subtle:  #3D3020;
+  --color-text:       #F5F0E8;
+  --color-text-muted: #A09888;
+  --color-yellow:     #FFD600;
+}
